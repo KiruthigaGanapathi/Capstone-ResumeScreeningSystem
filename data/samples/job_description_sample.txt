@@ -1,0 +1,51 @@
+JOB DESCRIPTION
+
+Position: Senior Python Backend Developer
+
+Company: Tech Innovations Inc.
+
+Location: Remote
+
+About the Role:
+We are seeking an experienced Senior Python Backend Developer to join our growing engineering team. The ideal candidate will have strong expertise in building scalable backend systems and APIs using modern Python frameworks.
+
+Required Skills:
+• Python (5+ years of experience)
+• FastAPI or Django
+• SQL and Database Design (PostgreSQL, MySQL)
+• Docker and Containerization
+• AWS Cloud Services (EC2, S3, Lambda, RDS)
+• RESTful API Design
+• Git Version Control
+• Microservices Architecture
+
+Preferred Skills:
+• Kubernetes
+• Redis or Memcached
+• Message Queues (RabbitMQ, Kafka)
+• CI/CD Pipelines (Jenkins, GitLab CI)
+• Agile/Scrum Methodologies
+
+Responsibilities:
+• Design and develop scalable backend services
+• Build and maintain RESTful APIs
+• Optimize database queries and performance
+• Deploy and maintain cloud infrastructure
+• Collaborate with frontend developers
+• Write clean, maintainable, and well-documented code
+• Participate in code reviews
+• Mentor junior developers
+
+Requirements:
+• Bachelor's degree in Computer Science or related field
+• 5+ years of professional software development experience
+• Strong problem-solving skills
+• Excellent communication skills
+• Ability to work independently and in a team
+
+What We Offer:
+• Competitive salary
+• Remote work flexibility
+• Professional development opportunities
+• Health insurance
+• 401(k) matching

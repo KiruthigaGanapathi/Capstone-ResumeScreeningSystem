@@ -1,0 +1,68 @@
+MICHAEL CHEN
+Software Developer
+Email: michael.chen@email.com | Phone: (555) 234-5678
+GitHub: github.com/mchen
+
+PROFESSIONAL SUMMARY
+Motivated Software Developer with 3 years of experience in backend development. Proficient in Python and web frameworks with a growing interest in cloud technologies and DevOps practices.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, Java
+Frameworks: Flask, Django, Express.js
+Databases: MySQL, SQLite, PostgreSQL
+Tools: Git, Docker (basic), Linux, VS Code
+Other: REST APIs, Unit Testing, Agile
+
+PROFESSIONAL EXPERIENCE
+
+Software Developer | Small Tech Company
+July 2021 - Present
+• Developed web applications using Flask and Django
+• Created RESTful APIs for mobile applications
+• Wrote SQL queries and managed MySQL databases
+• Participated in code reviews and team meetings
+• Fixed bugs and implemented new features
+• Worked in Agile environment with 2-week sprints
+
+Junior Developer | Local Startup
+June 2020 - June 2021
+• Built internal tools using Python scripts
+• Maintained existing web applications
+• Wrote basic unit tests for code coverage
+• Learned Git version control and team collaboration
+• Assisted senior developers with various tasks
+
+EDUCATION
+Bachelor of Science in Information Technology
+Community College | Graduated: 2020
+GPA: 3.4/4.0
+
+CERTIFICATIONS
+• Python Programming Certificate (2020)
+
+PROJECTS
+Blog Platform
+• Created simple blog using Flask and SQLite
+• User authentication and post management
+• Deployed on Heroku
+
+Todo List API
+• Built REST API using Django REST Framework
+• CRUD operations for task management
+• Basic authentication
+
+LANGUAGES
+English (Fluent)
+Mandarin (Native)
+
+INTERESTS
+Learning new technologies, Gaming, Cooking
+
+NOTES:
+This candidate has basic Python and database experience but lacks:
+- Cloud experience (AWS)
+- Advanced framework experience (FastAPI)
+- Microservices knowledge
+- Docker/containerization proficiency
+- 5+ years experience (only has 3 years)
+This should result in a PARTIAL MATCH (50-65% score)

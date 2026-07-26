@@ -1,0 +1,71 @@
+JOHN DOE
+Senior Software Engineer
+Email: john.doe@email.com | Phone: (555) 123-4567
+LinkedIn: linkedin.com/in/johndoe | GitHub: github.com/johndoe
+
+PROFESSIONAL SUMMARY
+Experienced Software Engineer with 6 years of expertise in backend development using Python, FastAPI, and cloud technologies. Proven track record of building scalable microservices and RESTful APIs. Strong problem-solving skills and passionate about clean code and best practices.
+
+TECHNICAL SKILLS
+Programming Languages: Python, JavaScript, SQL
+Frameworks: FastAPI, Django, Flask
+Databases: PostgreSQL, MySQL, MongoDB
+Cloud & DevOps: AWS (EC2, S3, RDS), Docker, Git, Linux
+Tools: Redis, Nginx, Postman, Swagger
+Other: RESTful APIs, Microservices, Agile, TDD
+
+PROFESSIONAL EXPERIENCE
+
+Senior Software Engineer | ABC Tech Solutions
+January 2020 - Present
+• Designed and developed RESTful APIs using FastAPI serving 1M+ daily requests
+• Implemented microservices architecture reducing system latency by 40%
+• Optimized PostgreSQL queries improving application response time by 35%
+• Built CI/CD pipelines using GitHub Actions for automated testing and deployment
+• Mentored 3 junior developers on Python best practices and code reviews
+• Collaborated with frontend team to integrate APIs with React applications
+
+Software Engineer | XYZ Digital Services
+June 2018 - December 2019
+• Developed backend services using Django and Django REST Framework
+• Designed database schemas for multiple client projects
+• Implemented authentication and authorization using JWT
+• Deployed applications on AWS EC2 with Docker containers
+• Wrote comprehensive unit and integration tests achieving 90% code coverage
+• Participated in Agile sprints and daily standup meetings
+
+Junior Developer | StartUp Innovations
+January 2017 - May 2018
+• Built Python scripts for data processing and automation
+• Contributed to the development of internal tools using Flask
+• Worked with MySQL databases and wrote complex SQL queries
+• Assisted senior developers in debugging and troubleshooting issues
+• Documented code and APIs for team knowledge sharing
+
+EDUCATION
+Bachelor of Science in Computer Science
+University of Technology | Graduated: 2016
+GPA: 3.7/4.0
+
+CERTIFICATIONS
+• AWS Certified Developer - Associate (2021)
+• Python Institute Certified Associate Python Programmer (2019)
+
+PROJECTS
+E-Commerce Backend System
+• Built scalable e-commerce backend using FastAPI and PostgreSQL
+• Implemented payment gateway integration with Stripe
+• Deployed on AWS with auto-scaling capabilities
+• Handled 10,000+ concurrent users during peak hours
+
+Real-Time Chat Application
+• Developed WebSocket-based chat system using Python
+• Used Redis for message queuing and session management
+• Implemented user authentication and message encryption
+
+LANGUAGES
+English (Native)
+Spanish (Intermediate)
+
+INTERESTS
+Open source contribution, Cloud architecture, Machine learning, Hiking

@@ -1,0 +1,35 @@
+# Web Frameworks
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+streamlit>=1.31.0
+
+# Document Processing
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+python-multipart>=0.0.6
+
+# AI and NLP
+sentence-transformers>=2.3.0
+transformers>=4.36.0
+torch>=2.1.0
+accelerate>=0.25.0
+
+# Data Processing
+numpy>=1.24.0
+pandas>=2.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+pydantic-settings>=2.1.0
+
+# HTTP and Async
+httpx>=0.26.0
+aiofiles>=23.2.0
+
+# Text Processing
+nltk>=3.8.0
+spacy>=3.7.0
+
+# Optional: For better PDF handling
+pdfplumber>=0.10.0

@@ -1,0 +1,78 @@
+SARAH JOHNSON
+Frontend Developer
+Email: sarah.johnson@email.com | Phone: (555) 987-6543
+Portfolio: sarahjohnson.dev | GitHub: github.com/sarahjdev
+
+PROFESSIONAL SUMMARY
+Creative Frontend Developer with 4 years of experience building responsive and user-friendly web applications. Specialized in React, TypeScript, and modern CSS frameworks. Passionate about creating intuitive user experiences and writing clean, maintainable code.
+
+TECHNICAL SKILLS
+Programming Languages: JavaScript, TypeScript, HTML5, CSS3
+Frameworks & Libraries: React, Next.js, Redux, Vue.js
+Styling: Tailwind CSS, Material-UI, Styled Components, SASS
+Tools: Git, Webpack, npm, Figma, Adobe XD
+Testing: Jest, React Testing Library, Cypress
+Other: Responsive Design, REST APIs, GraphQL, Agile
+
+PROFESSIONAL EXPERIENCE
+
+Frontend Developer | Digital Creative Agency
+March 2021 - Present
+• Developed responsive web applications using React and TypeScript
+• Collaborated with designers to implement pixel-perfect UI components
+• Optimized application performance reducing load time by 50%
+• Integrated RESTful APIs and GraphQL endpoints
+• Implemented state management using Redux and Context API
+• Conducted code reviews and mentored junior developers
+• Created reusable component library used across 5+ projects
+
+Junior Frontend Developer | WebSolutions Co.
+June 2019 - February 2021
+• Built interactive web pages using HTML, CSS, and JavaScript
+• Maintained and updated existing React applications
+• Worked closely with backend team to integrate APIs
+• Fixed bugs and improved cross-browser compatibility
+• Participated in daily standup meetings and sprint planning
+• Wrote unit tests to ensure code quality
+
+Intern - Web Development | Tech Startup
+January 2019 - May 2019
+• Assisted in building company website using React
+• Learned modern frontend development practices
+• Created responsive layouts for mobile and desktop
+• Contributed to UI/UX design discussions
+
+EDUCATION
+Bachelor of Science in Web Design & Development
+State University | Graduated: 2018
+GPA: 3.6/4.0
+
+CERTIFICATIONS
+• Meta Frontend Developer Professional Certificate (2022)
+• JavaScript Algorithms and Data Structures - freeCodeCamp (2020)
+
+PROJECTS
+E-Commerce Website
+• Built full-featured shopping platform using Next.js and Stripe
+• Implemented product filtering, search, and shopping cart
+• Responsive design with Tailwind CSS
+• Deployed on Vercel with CI/CD
+
+Task Management App
+• Created React-based task manager with drag-and-drop functionality
+• Used Redux for state management
+• Integrated with Firebase for authentication and data storage
+• Progressive Web App (PWA) support
+
+Personal Portfolio
+• Designed and developed personal portfolio website
+• Built with React and Framer Motion for animations
+• Showcases projects and blog posts
+• SEO optimized and accessible (WCAG 2.1 AA)
+
+LANGUAGES
+English (Native)
+French (Basic)
+
+INTERESTS
+UI/UX Design, Accessibility, Web Performance, Open Source, Photography

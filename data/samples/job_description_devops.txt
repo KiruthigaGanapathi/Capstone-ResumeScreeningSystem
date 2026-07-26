@@ -1,0 +1,59 @@
+JOB DESCRIPTION
+
+Position: DevOps Engineer
+
+Company: CloudScale Systems
+
+Location: Austin, TX (Remote Available)
+
+About the Role:
+Join our infrastructure team as a DevOps Engineer and help us build and maintain highly available, scalable cloud infrastructure. You'll work with cutting-edge technologies to automate deployments and ensure system reliability.
+
+Required Skills:
+• Kubernetes and Container Orchestration
+• Docker and Containerization
+• AWS or Azure Cloud Platforms
+• CI/CD Tools (Jenkins, GitLab CI, GitHub Actions)
+• Infrastructure as Code (Terraform, CloudFormation)
+• Linux System Administration
+• Bash/Python Scripting
+• Monitoring Tools (Prometheus, Grafana, ELK Stack)
+• Git Version Control
+
+Preferred Skills:
+• Helm Charts
+• Service Mesh (Istio, Linkerd)
+• Configuration Management (Ansible, Chef, Puppet)
+• Database Administration (PostgreSQL, MySQL, MongoDB)
+• Network Security and Firewalls
+• ArgoCD or Flux for GitOps
+• Microservices Architecture
+
+Responsibilities:
+• Design and implement CI/CD pipelines
+• Manage Kubernetes clusters and deployments
+• Automate infrastructure provisioning using Terraform
+• Monitor system performance and troubleshoot issues
+• Implement security best practices
+• Optimize cloud costs and resource utilization
+• Create and maintain technical documentation
+• Participate in on-call rotation
+• Collaborate with development teams on deployment strategies
+
+Requirements:
+• Bachelor's degree in Computer Science or equivalent experience
+• 3+ years of DevOps or Systems Engineering experience
+• Strong understanding of networking and security
+• Experience with high-traffic production systems
+• Problem-solving mindset
+• Excellent communication skills
+• Ability to work in fast-paced environment
+
+What We Offer:
+• Salary range: $110K - $150K
+• Remote work options
+• Professional certification reimbursement
+• Health, dental, and vision insurance
+• 401(k) with company match
+• Flexible PTO policy
+• Latest tools and equipment

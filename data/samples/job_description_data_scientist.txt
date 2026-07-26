@@ -1,0 +1,54 @@
+JOB DESCRIPTION
+
+Position: Senior Data Scientist
+
+Company: DataTech Analytics Inc.
+
+Location: Hybrid (New York, NY)
+
+About the Role:
+We are looking for a talented Senior Data Scientist to join our analytics team. You will work on cutting-edge machine learning projects and help drive data-driven decision making across the organization.
+
+Required Skills:
+• Python (3+ years in data science context)
+• Machine Learning (scikit-learn, TensorFlow, PyTorch)
+• Statistical Analysis and Hypothesis Testing
+• SQL and Data Manipulation (pandas, numpy)
+• Data Visualization (matplotlib, seaborn, Plotly)
+• Deep Learning and Neural Networks
+• Natural Language Processing (NLP)
+• Model Deployment and MLOps
+
+Preferred Skills:
+• Apache Spark for Big Data
+• Cloud ML Services (AWS SageMaker, Google Cloud AI)
+• A/B Testing and Experimentation
+• Time Series Analysis
+• Computer Vision
+• Jupyter Notebooks and Experiment Tracking
+• Docker and Kubernetes
+
+Responsibilities:
+• Build and deploy machine learning models for production
+• Analyze large datasets to extract actionable insights
+• Collaborate with engineering teams to integrate ML models
+• Design experiments and conduct A/B testing
+• Present findings to stakeholders and leadership
+• Stay current with latest ML research and techniques
+• Mentor junior data scientists
+
+Requirements:
+• Master's or PhD in Computer Science, Statistics, or related field
+• 4+ years of experience in data science or machine learning
+• Strong mathematical and statistical foundation
+• Experience with large-scale data processing
+• Excellent communication and presentation skills
+• Publications or contributions to ML research (preferred)
+
+What We Offer:
+• Competitive salary ($130K - $180K)
+• Stock options
+• Remote work flexibility
+• Conference attendance budget
+• Health and wellness benefits
+• Learning and development stipend
